@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feliz Día de la Novia 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ffe6f0, #ffe6fa);
+      font-family: 'Quicksand', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 600px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      position: relative;
+    }
+
+    .card h1 {
+      font-family: 'Pacifico', cursive;
+      color: #e91e63;
+      font-size: 2.5em;
+    }
+
+    .card p {
+      font-size: 1.2em;
+      margin-top: 20px;
+      color: #444;
+    }
+
+    .card img.foto {
+      width: 250px;
+      max-width: 250px;
+      height: 260px;
+      border-radius: 20px;
+      margin: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card img.foto:hover {
+      transform: scale(1.05);
+    }
+
+    .heart {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 60px;
+      animation: float 2s infinite ease-in-out;
+    }
+
+    .flowers {
+      position: absolute;
+      bottom: -30px;
+      left: -30px;
+      width: 80px;
+      transform: rotate(-15deg);
+      animation: swing 3s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes swing {
+      0%, 100% { transform: rotate(-15deg); }
+      50% { transform: rotate(15deg); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="heart" src="./img/Imagen de WhatsApp 2025-07-30 a las 14.21.23_5a4c92cf.jpg" alt="corazón" />
+    <img class="flowers" src="./img/Imagen de WhatsApp 2025-07-30 a las 14.21.34_34a9891f.jpg" alt="flores" />
+
+    <h1>Feliz Día de la Novia 💕</h1>
+    <p>
+      Hoy celebramos lo hermoso que es tenerte en mi vida.  
+      Gracias por hacerme sonreír, por ser mi cómplice y mi amor, por ser mi compinche en todo, mi compañera, mi amiga y mi novia te amo sobre todas las cosas, y nunca olvidare la forma tan hermosa como nacio nuestro amor mi pichonsita hermosa, feliz dia de la novia, en tu caso feliz dia de la mejor novia de este mundo.  
+      Te amo con todo mi corazón mi princesita.💖
+    </p>
+
+    <!-- Tus imágenes aquí -->
+    <img src="./img/Imagen de WhatsApp 2025-07-30 a las 14.26.10_1f999b69.jpg" alt="Foto juntos" class="foto" />
+    <img src="./img/Imagen de WhatsApp 2025-07-30 a las 14.21.34_d59372ed.jpg" alt="Otra foto" class="foto" />
+
+    <p><strong>01 de Agosto - Tú y yo, siempre hasta que la muerte nos separe 💘</strong></p>
+  </div>
+</body>
+</html>
